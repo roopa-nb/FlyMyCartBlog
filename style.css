@@ -1,0 +1,502 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f5f7fb;
+color:#333;
+line-height:1.6;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo{
+font-size:24px;
+font-weight:700;
+}
+
+.logo span{
+color:#d89d12;
+}
+
+nav a{
+margin:0 15px;
+text-decoration:none;
+color:#555;
+font-weight:500;
+}
+
+.ship-btn{
+background:#d89d12;
+color:white;
+padding:10px 22px;
+border-radius:25px;
+text-decoration:none;
+font-weight:600;
+}
+
+/* HERO */
+
+.hero{
+height:500px;
+background:url("photos/image9.png") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero-content h1{
+font-size:60px;
+margin-bottom:10px;
+}
+
+.hero-content span{
+color:#d89d12;
+}
+
+/* FEATURES */
+
+.features{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+padding:60px;
+max-width:1100px;
+margin:auto;
+padding:60px 60px 30px 60px;
+}
+
+.feature{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.05);
+text-align:center;
+}
+
+/* SERVICES */
+
+.blog{
+padding:60px 20px;
+max-width:1100px;
+margin:auto;
+padding:30px 60px 60px 60px; 
+}
+
+.blog-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+margin-top:40px;
+
+}
+
+.blog-card{
+background:#d89d12;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.05);
+transition:0.3s;
+}
+
+.blog-card:hover{
+transform:translateY(-5px);
+}
+
+.blog-card img{
+width:100%;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+.blog-card a{
+color:#d1d812;
+text-decoration:none;
+font-weight:500;
+}
+
+/* ABOUT FLYMYCART */
+
+.about-flymycart{
+padding:80px 20px;
+background:white;
+}
+
+.about-container{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+align-items:center;
+max-width:1100px;
+margin:auto;
+}
+
+.about-text h2{
+font-size:34px;
+margin-bottom:20px;
+}
+
+.about-text span{
+color:#d89d12;
+}
+
+.about-text p{
+line-height:1.8;
+margin-bottom:18px;
+text-align:justify;
+color:#444;
+}
+
+.about-image img{
+width:100%;
+max-width:450px;
+border-radius:12px;
+display:block;
+margin:auto;
+}
+
+/* WHY SECTION */
+
+.why-section{
+margin-top:60px;
+text-align:center;
+}
+
+.why-section h3{
+font-size:28px;
+margin-bottom:40px;
+}
+
+.why-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:40px;
+max-width:1100px;
+margin:auto;
+}
+
+.why-card{
+background:#f5f7fb;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.05);
+text-align:center;
+transition:0.3s;
+}
+
+.why-card:hover{
+transform:translateY(-5px);
+}
+
+.why-card h4{
+margin-bottom:10px;
+font-size:18px;
+}
+
+.why-card p{
+font-size:14px;
+color:#555;
+}
+
+/* FAQ */
+
+.faq{
+padding:60px 20px;
+background:white;
+max-width:900px;
+margin:auto;
+margin:80px auto;
+}
+
+.faq-item{
+border-bottom:1px solid #eee;
+padding:20px 0;
+cursor:pointer;
+}
+
+.answer{
+display:none;
+color:#666;
+margin-top:10px;
+}
+
+/* CTA */
+
+.cta{
+background:#d89d12;
+text-align:center;
+color:white;
+padding:80px 20px;
+position:relative;
+overflow:hidden;
+}
+
+.cta::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:url("photos/map.jpg") center/cover no-repeat;
+opacity:0.25;
+z-index:0;
+}
+
+.cta *{
+position:relative;
+z-index:1;
+}
+
+.cta-buttons a{
+display:inline-block;
+margin:10px;
+padding:14px 25px;
+border-radius:30px;
+text-decoration:none;
+font-weight:600;
+}
+
+.quote{
+background:#0d1b2a;
+color:white;
+}
+
+.contact{
+background:white;
+color:#333;
+}
+
+/* FOOTER */
+
+footer{
+background:#0d1b2a;
+color:white;
+padding:60px 20px;
+}
+
+.footer-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+max-width:1100px;
+margin:auto;
+}
+
+footer ul{
+list-style:none;
+}
+
+footer li{
+margin:8px 0;
+}
+
+footer a{
+text-decoration:none;
+color:white;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.features{
+grid-template-columns:1fr;
+}
+
+.blog-grid{
+grid-template-columns:1fr;
+}
+
+.about-container{
+grid-template-columns:1fr;
+text-align:center;
+}
+
+.about-text p{
+text-align:left;
+}
+
+.why-grid{
+grid-template-columns:1fr 1fr;
+}
+
+.footer-grid{
+grid-template-columns:1fr;
+}
+
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width:1024px){
+
+.features{
+grid-template-columns:repeat(2,1fr);
+}
+
+.blog-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+.why-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+
+@media (max-width:768px){
+
+/* Navbar */
+
+/* MOBILE NAVBAR FIX */
+
+@media (max-width:768px){
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 20px;
+flex-direction:row;   /* keep row layout */
+}
+
+/* logo */
+
+.logo{
+font-size:20px;
+}
+
+/* navigation links */
+
+nav{
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+nav a{
+font-size:13px;
+margin:0 6px;
+}
+
+/* ship button */
+
+.ship-btn{
+padding:8px 14px;
+font-size:13px;
+border-radius:20px;
+}
+
+}
+/* Hero */
+
+.hero{
+height:auto;
+padding:80px 20px;
+}
+
+.hero-content h1{
+font-size:32px;
+line-height:1.3;
+}
+
+.hero-content p{
+font-size:16px;
+}
+
+/* Features */
+
+.features{
+grid-template-columns:1fr;
+padding:40px 20px;
+}
+
+/* Services */
+
+.blog{
+padding:40px 20px;
+}
+
+.blog-grid{
+grid-template-columns:1fr;
+gap:20px;
+}
+
+/* About */
+
+.about-container{
+grid-template-columns:1fr;
+text-align:center;
+gap:30px;
+}
+
+.about-text p{
+text-align:left;
+}
+
+/* Why section */
+
+.why-grid{
+grid-template-columns:1fr;
+}
+
+/* FAQ */
+
+.faq{
+padding:40px 20px;
+}
+
+/* CTA */
+
+.cta{
+padding:60px 20px;
+}
+
+.cta-buttons{
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+/* Footer */
+
+.footer-grid{
+grid-template-columns:1fr;
+text-align:center;
+}
+
+}
+
+
+@media (max-width:480px){
+
+.hero-content h1{
+font-size:26px;
+}
+
+.hero-content p{
+font-size:14px;
+}
+
+.blog-card{
+padding:15px;
+}
+
+}
